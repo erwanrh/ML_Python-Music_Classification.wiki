@@ -8,4 +8,4 @@ The Youtube scrapping is done with the `urllib` library and is easily done thank
 The library `youtube_dl` was used to download a file from youtube and the `ffmpeg` package to convert the file into .wav. Note that we automatically delete the file download after the features are extracted from it. 
 
 ## Tutorial
-
+[Follow this link](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tutorial)
