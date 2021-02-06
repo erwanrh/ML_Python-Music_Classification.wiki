@@ -7,7 +7,7 @@ Our approach follows three main steps :
   - Processing a labelled dataset of audio files : extraction features from them
   - Using a dataset of these extracted features to train our classifier
 
-MENU
+## MENU
   * [Home](https://github.com/erwanrh/ML_Python-Music_Classification/wiki)
   * [Data](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Data)
     * [Dataset](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Dataset)
