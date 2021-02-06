@@ -11,3 +11,4 @@
   * [Model](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Model)
   * [Interface](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Interface)
     * [Tutorial](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tutorial)
+   * [Label Encoding](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Label-encoding)
