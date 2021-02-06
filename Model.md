@@ -17,5 +17,5 @@ In the `Functions_NN.py` script we create a class *Neural_Network_Classif* that 
 ![All_Models_performance"](https://github.com/erwanrh/ML_Python-Music_Classification/blob/main/Python/Outputs/NN_metrics/AllModels.png?raw=true)
 
 ## Chosen model
-There are 85 neurons in the input layer, one for each feature of an audio file, seven hidden layers with different activation functions, and 10 neurons in the output layer, one for each musical genre. We used different activation function for each layer : ReLu, Linear and Softmax. This one can be found in the `02_NN_Train_Model.py`. The architecture is the following :
+There are 89 neurons in the input layer, one for each feature of the audio file, seven hidden layers with different activation functions, and 10 neurons in the output layer, one for each musical genre. We used different activation function for each layer : ReLu, Linear and Softmax. This one can be found in the `02_NN_Train_Model.py`. The architecture is the following :
 ![NN_Architecture](https://github.com/erwanrh/ML_Python-Music_Classification/blob/main/Python/Outputs/NN_architecture.png?raw=true)
