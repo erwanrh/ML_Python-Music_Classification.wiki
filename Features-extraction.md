@@ -10,18 +10,6 @@ We tested a lot of them but here are the remaining one, used in our model (we ch
   - Chroma features
   - Tempo
 
-#### MFCCs
-The timbre can be defined as the quality or color of a music. We can find the timbral qualities of a music with its spectral information. Previous research papers have shown that MFCCs are a powerful tool to represent the spectral content of a audio file.
-In sound processing, the mel-frequency cepstrum is a representation of the short-term power spectrum of a sound, based on a linear cosine transform of a log power spectrum on a nonlinear mel scale of frequency. Mel-frequency cepstral coefficients (MFCCs) are coefficients that collectively make up an MFC and are derived from the following steps for one audio file :
-  - Division of the audio file into small frames of 20-40 ms: the resulting vector is a time series representing the audio file.
-  - Estimation of the power spectrum for each frame using the Fourier Transform. It is equivalent to the power present for each frequency band within that frame.
-  - For each output, a mel-spaced filterbank is used to highlight the most relevant frequency bands. Each filter is related to a particular frequency band and only keeps values that fall inside this range resulting in a series of filterbank energies.
-  - Computation of the logarithms of the filterbank energies.
-  - Transformation on the logarithms into discrete cosine and deletion of approximately half of the results.
- 
-Here is the mel-frequency spectrogram of four songs from four different genres. 
-![melspectro](https://github.com/erwanrh/ML_Python-Music_Classification/blob/main/Python/Outputs/MFCs.png?raw=true)
-
 #### Chroma features
 These features are related to musical notes in a song. It is the estimation of the intensity with which each note is present in an audio file and how the changes between two notes occurs in time. These information are useful because each musical genre tends towards different key signature that is the most frequently played note in a song.
 A chromagram has shape `(12, n_frames)`. 12 for each of the 12 semitones in an octave C, C#, D..., B. Each bin in the chroma spectrogram represents the average energy of that semitone (across all octaves). `n_frames` is the number of time-frames in the spectrogram. Each frame is `hop_length/sr` seconds long, with `sr` is the sample rate of the loaded audio file. To go to a given time in seconds in this spectrogram, compute `frame_no = int(time/hop_length/sr)`.
