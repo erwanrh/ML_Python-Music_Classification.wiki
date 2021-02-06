@@ -6,7 +6,7 @@ We found the link of this dataset on Kaggle which comes pre-organised into folde
 So, we decided to improve this dataset by adding new songs and new genres using webscrapping on YouTube. To do that, we chose some well-known labelled playlist on YouTube to add songs in existing genres and to add new genres. 
 
 Here is the examples of four songs from four different genres. 
-![alt text](Python/Outputs/waveforms.png "Waveplot visualization of 4 different-genre musical extracts")
+![alt text](Phttps://github.com/erwanrh/ML_Python-Music_Classification/blob/main/Python/Outputs/waveforms.png?raw=true "Waveplot visualization of 4 different-genre musical extracts")
 
 ### Extracting features from audio files
 To use Machine Learning and create a classifier based on audio files alone, we need our data to be represented numerically. The first step is to process our dataset to extract relevant characteristics and store them in vector format. 
