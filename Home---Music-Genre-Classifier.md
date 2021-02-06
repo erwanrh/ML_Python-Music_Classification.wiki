@@ -1,4 +1,3 @@
-# Music Genre Classification
 #### By Lilia BEN BACCAR and Erwan RAHIS
 
 ## Context 
