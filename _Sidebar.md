@@ -8,6 +8,7 @@
       * [Tempo](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tempo)
       * [Zero-crossing rate](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Zero-crossing-rate)
       * [Spectral roll-off](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Spectral-roll-off)
+    * [Data Visualization](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Data Visualization)
     * [Label Encoding](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Label-encoding)
   * [Model](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Model)
   * [Interface](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Interface)
