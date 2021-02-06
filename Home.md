@@ -1,5 +1,3 @@
-#### By Lilia BEN BACCAR and Erwan RAHIS
-
 ## Context of the audio  genre classification task
 Given the giant quantity of music available on Internet and the need to manage large song databases, solutions have to be found in order to automatically analyse and annotate music. The aim of our project is to create a model to automatically classify song extracts into the correct musical genre. There are a lot of applications of automated music genre recognition like music streaming services to discover similar songs for example.
 
