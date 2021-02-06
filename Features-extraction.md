@@ -8,6 +8,6 @@ In 2008, Panagakis and al. said that there are three types of audio feature usua
 Here are the features that we chose for our model :
 * [Mel-frequency Cepstral Coefficients](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Mel-frequency-cepstral-coefficients)
 * [Chroma features](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Chroma-features)
-* [Tempo](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Chroma-features)
+* [Tempo](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tempo)
 * [Zero-crossing rate](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Zero-crossing-rate)
 * [Spectral roll-off](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Spectral-roll-off)
