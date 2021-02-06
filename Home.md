@@ -6,3 +6,18 @@ The main goal of our classifier to perform well is to understand what makes a mu
 Our approach follows three main steps :
   - Processing a labelled dataset of audio files : extraction features from them
   - Using a dataset of these extracted features to train our classifier
+
+MENU
+  * [Home](https://github.com/erwanrh/ML_Python-Music_Classification/wiki)
+  * [Data](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Data)
+    * [Dataset](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Dataset)
+    * [Features extraction](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Features-extraction)
+      * [Mel frequency cepstral coefficients](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Mel-frequency-cepstral-coefficients)
+      * [Chroma features](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Chroma-features)
+      * [Tempo](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tempo)
+      * [Zero-crossing rate](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Zero-crossing-rate)
+      * [Spectral roll-off](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Spectral-roll-off)
+    * [Label Encoding](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Label-encoding)
+  * [Model](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Model)
+  * [Interface](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Interface)
+    * [Tutorial](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Tutorial)
