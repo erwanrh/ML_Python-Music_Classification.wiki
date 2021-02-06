@@ -5,7 +5,9 @@ In 2008, Panagakis and al. said that there are three types of audio feature usua
   - Rhythmics features : tempo,…
   - Pitch content features : chroma features,…
 
-We tested a lot of them but here are the remaining one, used in our model (we chose to use one type of feature per category):
-  - Mel-frequency Cepstral Coefficients (MFCCs)
-  - Chroma features
-  - Tempo
+Here are the features that we chose for our model :
+* [Mel-frequency Cepstral Coefficients](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Mel-frequency-cepstral-coefficients)
+* [Chroma features](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Chroma-features)
+* [Tempo](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Chroma-features)
+* [Zero-crossing rate](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Zero-crossing-rate)
+* [Spectral roll-off](https://github.com/erwanrh/ML_Python-Music_Classification/wiki/Spectral-roll-off)
