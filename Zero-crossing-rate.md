@@ -1,1 +1,2 @@
-...
+The timbre can also be measured with the zero-crossing rate. The Zero-Crossing Rate of an audio frame is the rate of sign-changes of the signal during the frame. In other words, it is the number of times the signal changes value, from positive to negative and vice versa, divided by the length of the frame. 
+This feature is used as a mesure of smoothness / noisiness of a signal. It is also known to reflect, in a rather coarse manner, the spectral characteristics of a signal.
